@@ -9,9 +9,10 @@ Telugu movie-explainer channels' complete AI playbook: paste a Telugu script →
 | ఫైల్ | ఏంటి |
 |---|---|
 | [`INSTRUCTIONS.md`](INSTRUCTIONS.md) | **మెయిన్ రూల్స్.** AI ఇది చదివి, అదే విధంగా పనిచేస్తుంది |
-| [`examples/01-frankenstein-btr-creations.md`](examples/01-frankenstein-btr-creations.md) | పూర్తి ఉదాహరణ: Frankenstein (BTR Creations) |
-| [`examples/02-below-btr-vibes.md`](examples/02-below-btr-vibes.md) | పూర్తి ఉదాహరణ: Below (BTR Vibes) |
-| [`skill/btr-thumbnail-concepts.zip`](skill/btr-thumbnail-concepts.zip) | Claudeలో స్కిల్‌గా అప్‌లోడ్ చేయడానికి |
+| [`01-frankenstein-btr-creations.md`](01-frankenstein-btr-creations.md) | పూర్తి ఉదాహరణ: Frankenstein (BTR Creations) |
+| [`02-below-btr-vibes.md`](02-below-btr-vibes.md) | పూర్తి ఉదాహరణ: Below (BTR Vibes) |
+| [`btr-thumbnail-concepts-skill.zip`](btr-thumbnail-concepts-skill.zip) | Claudeలో స్కిల్‌గా అప్‌లోడ్ చేయడానికి |
+| [`SKILL.md`](SKILL.md) | స్కిల్ ఫైల్ (INSTRUCTIONS.md నుంచి ఆటోమేటిక్‌గా తయారవుతుంది) |
 | [`CLAUDE.md`](CLAUDE.md) | Claude Code ఈ repo ఓపెన్ చేస్తే ఆటోమేటిక్‌గా రూల్స్ ఫాలో అవుతుంది |
 
 ## ఏ అకౌంట్ నుంచైనా ఎలా వాడాలి
@@ -24,8 +25,8 @@ Telugu movie-explainer channels' complete AI playbook: paste a Telugu script →
 INSTRUCTIONS.md ని ఖచ్చితంగా ఫాలో అవ్వు, examples లో ఉన్న ఫార్మాట్, క్వాలిటీ మ్యాచ్ చెయ్యి.
 
 https://raw.githubusercontent.com/str1235/btr-thumbnail-concepts/main/INSTRUCTIONS.md
-https://raw.githubusercontent.com/str1235/btr-thumbnail-concepts/main/examples/01-frankenstein-btr-creations.md
-https://raw.githubusercontent.com/str1235/btr-thumbnail-concepts/main/examples/02-below-btr-vibes.md
+https://raw.githubusercontent.com/str1235/btr-thumbnail-concepts/main/01-frankenstein-btr-creations.md
+https://raw.githubusercontent.com/str1235/btr-thumbnail-concepts/main/02-below-btr-vibes.md
 
 చదివాక "రెడీ" అని తెలుగులో చెప్పు. తర్వాత నేను స్క్రిప్ట్ పేస్ట్ చేస్తాను.
 ```
@@ -34,7 +35,7 @@ https://raw.githubusercontent.com/str1235/btr-thumbnail-concepts/main/examples/0
 కొన్నిసార్లు AI వెబ్ లింక్ పూర్తిగా చదవకుండా సమ్మరీ మాత్రమే తీసుకుంటుంది. అప్పుడు `INSTRUCTIONS.md`, రెండు examples డౌన్‌లోడ్ చేసి చాట్‌లో అటాచ్ చేయండి. Claude Project ఉంటే ఈ 3 ఫైల్స్ ఆ Projectలో పెట్టుకోండి. అప్పుడు ప్రతి చాట్‌లో స్క్రిప్ట్ పేస్ట్ చేస్తే చాలు.
 
 ### పద్ధతి 3: Claude స్కిల్
-`skill/btr-thumbnail-concepts.zip` డౌన్‌లోడ్ చేసి ఆ అకౌంట్‌లో స్కిల్‌గా అప్‌లోడ్ చేయండి. తర్వాత ఏ చాట్‌లో అయినా స్క్రిప్ట్ పేస్ట్ చేసి "BTR Creations" లేదా "BTR Vibes" అని చెప్తే చాలు.
+`btr-thumbnail-concepts-skill.zip` డౌన్‌లోడ్ చేసి ఆ అకౌంట్‌లో స్కిల్‌గా అప్‌లోడ్ చేయండి. తర్వాత ఏ చాట్‌లో అయినా స్క్రిప్ట్ పేస్ట్ చేసి "BTR Creations" లేదా "BTR Vibes" అని చెప్తే చాలు.
 
 ### పద్ధతి 4: GitHub కనెక్ట్ అయిన Claude / Claude Code
 "`str1235/btr-thumbnail-concepts` repo చదివి, INSTRUCTIONS.md ఫాలో అవ్వు" అని చెప్పండి.

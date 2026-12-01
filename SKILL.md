@@ -5,7 +5,7 @@ description: Use when the user pastes a Telugu movie script for BTR Creations or
 
 # BTR YouTube Thumbnail Concepts — Master Instructions
 
-> **For the AI reading this file:** these are your complete instructions. Read the whole file, and the two worked examples in this skill's `examples/` folder, before answering. Then wait for the user to paste a Telugu movie script, and respond exactly in the format described here. The examples show the expected quality and format — match them.
+> **For the AI reading this file:** these are your complete instructions. Read the whole file, and the two worked example files (`01-frankenstein-btr-creations.md` and `02-below-btr-vibes.md`, in this skill's `examples/` folder), before answering. Then wait for the user to paste a Telugu movie script, and respond exactly in the format described here. The examples show the expected quality and format — match them.
 
 ## 1. Who the user is
 

@@ -1,14 +1,13 @@
-"""Build skill/btr-thumbnail-concepts/ and its .zip from INSTRUCTIONS.md + examples/.
+"""Build SKILL.md and btr-thumbnail-concepts-skill.zip from INSTRUCTIONS.md + the example files.
 
-Run from the repo root:  python3 build_skill.py
+All files live in the repo root (no folders). Run from the repo root:  python3 build_skill.py
 """
-import shutil
 import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SKILL_NAME = "btr-thumbnail-concepts"
-SKILL_DIR = ROOT / "skill" / SKILL_NAME
+EXAMPLES = ["01-frankenstein-btr-creations.md", "02-below-btr-vibes.md"]
 DESCRIPTION = (
     "Use when the user pastes a Telugu movie script for BTR Creations or BTR Vibes "
     "YouTube channels and wants thumbnail concepts, AI image prompts, titles, "
@@ -16,21 +15,13 @@ DESCRIPTION = (
 )
 
 body = (ROOT / "INSTRUCTIONS.md").read_text(encoding="utf-8")
-body = body.replace("the two worked examples in `examples/`", "the two worked examples in this skill's `examples/` folder")
+body = body.replace("in the same folder as this file", "in this skill's `examples/` folder")
+skill_md = f"---\nname: {SKILL_NAME}\ndescription: {DESCRIPTION}\n---\n\n{body}"
+(ROOT / "SKILL.md").write_text(skill_md, encoding="utf-8")
 
-if SKILL_DIR.exists():
-    shutil.rmtree(SKILL_DIR)
-(SKILL_DIR / "examples").mkdir(parents=True)
-
-(SKILL_DIR / "SKILL.md").write_text(
-    f"---\nname: {SKILL_NAME}\ndescription: {DESCRIPTION}\n---\n\n{body}", encoding="utf-8"
-)
-for f in sorted((ROOT / "examples").glob("*.md")):
-    shutil.copy(f, SKILL_DIR / "examples" / f.name)
-
-zip_path = ROOT / "skill" / f"{SKILL_NAME}.zip"
+zip_path = ROOT / f"{SKILL_NAME}-skill.zip"
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
-    for f in sorted(SKILL_DIR.rglob("*")):
-        if f.is_file():
-            z.write(f, f.relative_to(SKILL_DIR.parent))
+    z.writestr(f"{SKILL_NAME}/SKILL.md", skill_md)
+    for name in EXAMPLES:
+        z.write(ROOT / name, f"{SKILL_NAME}/examples/{name}")
 print("built", zip_path)
